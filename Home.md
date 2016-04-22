@@ -8,8 +8,8 @@
 5. [Event Detection Module](https://github.com/Lefteris008/EvS/wiki/5.-Event-Detection-Module)
 6. [Sentiment Analysis Module](https://github.com/Lefteris008/EvS/wiki/6.-Sentiment-Analysis-Module)
 7. [Evaluation Module](https://github.com/Lefteris008/EvS/wiki/7.-Evaluation-Module)
-8. [Experimenter Module]()
-9. [EvS Module (Main Module)]()
+8. [Experimenter Module](https://github.com/Lefteris008/EvS/wiki/8.-Experimenter-Module)
+9. [EvS Module (Main Module)](https://github.com/Lefteris008/EvS/wiki/9.-EvS-Module-%28Main-Module%29)
 10. [Utilities Module]()
 
 
