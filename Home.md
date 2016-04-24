@@ -10,7 +10,7 @@
 7. [Evaluation Module](https://github.com/Lefteris008/EvS/wiki/7.-Evaluation-Module)
 8. [Experimenter Module](https://github.com/Lefteris008/EvS/wiki/8.-Experimenter-Module)
 9. [EvS Module (Main Module)](https://github.com/Lefteris008/EvS/wiki/9.-EvS-Module-%28Main-Module%29)
-10. [Utilities Module]()
+10. [Utilities Module](https://github.com/Lefteris008/EvS/wiki/10.-Utilities-Module)
 
 
 
