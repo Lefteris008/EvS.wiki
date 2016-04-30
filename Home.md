@@ -12,7 +12,7 @@
 9. [EvS Module (Main Module)](https://github.com/Lefteris008/EvS/wiki/09.-EvS-Module-%28Main-Module%29)
 10. [Utilities Module](https://github.com/Lefteris008/EvS/wiki/10.-Utilities-Module)
 
-Example of running the tool from the console:
+Example of running the tool (example version 1.5) from the console:
 
     java -jar EvS-1.5.jar -mongoL -opf -nosentiment
 
