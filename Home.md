@@ -14,7 +14,7 @@
 
 Example of running the tool from the console:
 
-    java -jar evs.jar -mongoL -opf -nosentiment
+    java -jar EvS-1.5.jar -mongoL -opf -nosentiment
 
 The previous shows the MongoDB logging information, hides inline information and runs the simple Offline Peak Finding algorithm. Refer to [Ch.2 Prerequisites](https://github.com/Lefteris008/EvS/wiki/02.-Prerequisites).
 
